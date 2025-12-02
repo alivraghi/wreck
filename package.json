@@ -2,7 +2,7 @@
     "name": "@hapi/wreck",
     "description": "HTTP Client Utilities",
     "version": "18.1.0-01",
-    "repository": "git://github.com/hapijs/wreck",
+    "repository": "https://bitbucket.org/SirtiWPL/wreck.git",
     "main": "lib/index",
     "types": "lib/index.d.ts",
     "keywords": [

@@ -1,7 +1,7 @@
 {
     "name": "@hapi/wreck",
     "description": "HTTP Client Utilities",
-    "version": "18.1.0-01",
+    "version": "18.1.0-ologw-fibra-0",
     "repository": "https://bitbucket.org/SirtiWPL/wreck.git",
     "main": "lib/index",
     "types": "lib/index.d.ts",
